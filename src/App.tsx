@@ -135,6 +135,21 @@ const TRANSLATIONS = {
         }
       ]
     },
+    brands: {
+      title: "BRANDS / 合作品牌",
+      subtitle: "曾深度参与研究与策略工作的品牌矩阵",
+      list: [
+        { name: "Free People", project: "线上退货行为试点研究" },
+        { name: "Olay / P&G", project: "AI 创意元学习项目" },
+        { name: "Kiehl's", project: "UV防晒 Gen Z 创意策略简报" },
+        { name: "Pfizer (Viagra)", project: "节日营销消费者洞察" },
+        { name: "Dove", project: "2024中国核心产品重新上市策略" },
+        { name: "Colgate", project: "中国口腔健康消费者洞察提案" },
+        { name: "Abu Dhabi Tourism", project: "中国市场家庭旅游洞察策略" },
+        { name: "Bimbo Bakeries", project: "SensoryBloom 产品概念开发" },
+        { name: "Jelly Belly", project: "品牌重新上市策略项目" }
+      ]
+    },
     projects: {
       title: "PROJECTS / 核心项目",
       subtitle: "真实科学的实战，用数字交付商业增长的解药",
@@ -183,9 +198,10 @@ const TRANSLATIONS = {
           id: "port-1",
           title: "Ogilvy Case Studies Framework Slides",
           category: "BRAND STRATEGY / OGILVY",
-          thumbnail: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og1.png",
+          thumbnail: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/1.001.jpeg",
           desc: "主导奥美专属‘3.8妇女节营销策略图鉴’，横跨多行业、多品类视角，为内部创意提供全景式的女性营销实战指南。",
           slides: [
+            { title: "封面", desc: "Ogilvy Case Studies Framework Slides", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/1.001.jpeg" },
             { title: "模块 01: 核心品类市场空间与竞争格局洞察", desc: "分析多平台竞品表现，深度拆解核心竞争格局、价格段分布与市场空白机会点。", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og1.png" },
             { title: "模块 02: 社交聆听与消费者决策障碍漏斗分析", desc: "提取多平台海量高权重讨论，挖掘目标用户的不满意与未满足诉求，重设沟通支点。", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og2.png" },
             { title: "模块 03: 竞品品牌定位矩阵与核心卖点对标", desc: "科学对标头部快消与奢侈品牌的交互矩阵声量，发掘差异化高端溢价定位空间。", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og3.png" },
@@ -208,6 +224,17 @@ const TRANSLATIONS = {
             { title: "步骤 3: 结合可用性 A/B 最终调优的路径报告", desc: "以真实的漏斗追踪了 200+ 人，发现将多余字段并归即可显著降低申请流失率，减少 25% 磨合故障。", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/polaris4.png" }
           ],
           detailText: "本 PRD 体现了极高标准的产品经理敏锐度。不仅是好看的UI，更是在交互深层对行为心理学的运用（如心理摩擦力计算），确保每步用户选择都有充分的科学论据。"
+        },
+        {
+          id: "port-3",
+          title: "2040年的AI历史",
+          category: "VIDEO DOCUMENTARY / AI HISTORY",
+          isVideo: true,
+          videoUrl: "https://player.bilibili.com/player.html?bvid=BV1Uxjh6CEF7&autoplay=0",
+          desc: "一部以电影风格呈现的双时间线纪录片，聚焦于2024年一场真实的诉讼——一位母亲因儿子与AI伴侣产生情感依附后轻生，将Character.AI告上法庭。这场诉讼成为分叉点，将AI伴侣行业引向了两条截然不同的未来。繁荣时间线里，集体行动困境被打破，一个更健康的行业默认值得以锁定；萎缩时间线里，同样的行业从中得出了相反的教训——一千万个局部理性的选择，悄悄侵蚀了人类对亲密关系的能力。影片将价值锁定、渐进式失权、拟人化的逆转等9个行为科学概念贯穿于双时间线叙事中。",
+          subtext: "宾夕法尼亚大学 · 行为决策科学硕士课程 · 2026",
+          link: "https://www.bilibili.com/video/BV1Uxjh6CEF7",
+          linkText: "在B站观看 / WATCH ON B站"
         }
       ]
     },
@@ -332,6 +359,21 @@ const TRANSLATIONS = {
         }
       ]
     },
+    brands: {
+      title: "BRANDS I'VE WORKED WITH",
+      subtitle: "Brands I've contributed to through research & strategy",
+      list: [
+        { name: "Free People", project: "Online Return Behavior Pilot Study" },
+        { name: "Olay / P&G", project: "AI Creative Meta-Learning Project" },
+        { name: "Kiehl's", project: "UV Sunscreen Gen Z Creative Strategy" },
+        { name: "Pfizer (Viagra)", project: "Holiday Marketing Consumer Insights" },
+        { name: "Dove", project: "2024 China Core Relaunch Strategy" },
+        { name: "Colgate", project: "China Oral Health Consumer Insights Proposal" },
+        { name: "Abu Dhabi Tourism", project: "China Family Travel Insight Strategy" },
+        { name: "Bimbo Bakeries", project: "SensoryBloom Concept Development" },
+        { name: "Jelly Belly", project: "Brand Relaunch Strategy Project" }
+      ]
+    },
     projects: {
       title: "PROJECTS",
       subtitle: "Empirical business designs, mathematical rigor, and market results",
@@ -380,9 +422,10 @@ const TRANSLATIONS = {
           id: "port-1",
           title: "Ogilvy Case Studies Framework Slides",
           category: "BRAND STRATEGY / OGILVY",
-          thumbnail: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og1.png",
+          thumbnail: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/1.001.jpeg",
           desc: "I led a 'International Women's Day Marketing Strategy Playbook' tailored for Ogilvy, cross-analyzing diverse industries to provide a panoramic guide for cross-category female marketing practices.",
           slides: [
+            { title: "Cover", desc: "Ogilvy Case Studies Framework Slides", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/1.001.jpeg" },
             { title: "Part 01: Core Category Market Opportunity & Competitive Landscape", desc: "Analyzing multi-platform competitor performances to unpack core competition status, pricing brackets, and white space opportunities.", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og1.png" },
             { title: "Part 02: Social Listening Text Processing and Consumer Funnels", desc: "Harvesting high-traffic social media voice nodes to extract user friction barriers and refine brand communication anchors.", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og2.png" },
             { title: "Part 03: Competitor Positioning Matrix & Sound Share Benchmarking", desc: "Plotting volume vectors alongside premium brand perceptions to isolate functional blue-ocean niches.", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/og3.png" },
@@ -405,6 +448,17 @@ const TRANSLATIONS = {
             { title: "Step 3: Post-A/B Optimizer & Journey Usability Analysis", desc: "Tracked 200+ target users, proving that consolidating high-friction inputs mitigated drop-off risks and decreased UX errors by 25%.", image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/polaris4.png" }
           ],
           detailText: "I led the end-to-end UX research and product design for the Polaris AI Intelligent Applicant Portal, leveraging 5 design iterations and A/B testing to optimize search and application workflows."
+        },
+        {
+          id: "port-3",
+          title: "AI Histories from 2040",
+          category: "VIDEO DOCUMENTARY / AI HISTORY",
+          isVideo: true,
+          videoUrl: "https://player.bilibili.com/player.html?bvid=BV1Uxjh6CEF7&autoplay=0",
+          desc: "A cinematic dual-timeline documentary set in 2040, tracing how a single 2024 lawsuit — a mother suing Character.AI after her son's death — became the fork point that split the future of AI companionship in two. In the Flourishing timeline, coordinated outrage broke a collective action problem, locking in a healthier default. In the Atrophy timeline, the same industry took the opposite lesson — and ten million locally rational choices quietly eroded humanity's capacity for intimacy. The film deploys 9 behavioral science concepts across both timelines — including value lock-in, gradual disempowerment, and an inversion of anthropomorphism — to show how the same mechanisms produce opposite outcomes depending on which default gets locked in first.",
+          subtext: "MBDS 5410 · University of Pennsylvania · 2026",
+          link: "https://www.bilibili.com/video/BV1Uxjh6CEF7",
+          linkText: "WATCH ON BILIBILI"
         }
       ]
     },
@@ -441,6 +495,9 @@ const SHARE_ITEMS = {
       {
         title: "做只自由的鸟 飞向你的山",
         image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/IMG_5363.jpg",
+        images: [
+          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/IMG_5363.jpg"
+        ],
         content: "人永远在生活的阶段里困惑于同一个问题：\n我是谁，我要去哪。\n\n我尝试在各种经历里急于寻求答案，亦或是想要准确地标签化自己为某一类人。标签很重要，是对我们自我价值的肯定。看到了标签，等于读懂了自己：我要成为伟大的市场洞察分析师，我是enfj，我想…\n\n所有对自己的认知起始于对“我”的表达。可是，并不是每一个表达都是真实且纯粹的。在其他个体的“凝视”下，我们倾向把所有看起来更加光鲜的标签放在第一位。于是我们开始说：是的，我是一位伟大的市场洞察分析师，同时，我有一个旅行梦。其实我更想做的，是变成风飞到山的那一边。\n\n那些更重要的事情被放在后面了，我们却总是选择短暂的忽略。可这一举动，很多人选择了忽略一辈子。选择了一辈子不去成为自己真正想要成为的人。\n\n从我的本科开始，我就总是在桌前苦恼，自己该要找什么样的工作，去往何方呢？我总觉得自己被困在一个瓶子里，无法打破那些属于社会亦或是成人世界间默认的规则。我总是强行说服自己，名校毕业后，要争取成为一个会赚钱的人。\n\n人生的白纸是不是就只有这一种画法，不。毕业后，我在印尼旅居了十八天，我喜欢这里的风，海，食物，和人们。我发现，只要在一个我喜欢的地方，我就能够紧紧地抓住一个我想看见的我。我发现，巴厘岛是个能够让我静下来，进行修行、运动和写作的地方。这种感觉同样发生在别处，例如我能够上海自然地社交、看展和骑行；我能够在巴黎自然地享受艺术、美食和日落。\n\n我对所有我过去接触过的工种，都没有什么意见。而我发现其中的玄机就是，如果我能在一个我喜欢的地方做，生活就会顺利很多。说直白点，那就是把自己当成一只自由的鸟吧。如果你热爱旅行，想在不同的地方生活，那就不要去纠结所有其他次要的问题。把这个当成你的人生主线任务，让其他选择成为辅佐实现这个目标的工具。\n\n我曾经的爱人跟我说过，人一旦找到自己，就永远不会忘记那种感觉。如今我终于领会到其中的奥妙，那种感觉会一直跟着你，直到你愿意承认并把它捧在手心。不要去忽略自己最真实的感受，刻意压抑它。\n\n自由如风，人生苦短，做自己吧。",
         platform: "小红书"
       }
@@ -492,21 +549,6 @@ const SHARE_ITEMS = {
           "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/hainan8.JPG"
         ],
         content: "在海南的椰风海浪里独行，这片热带土地让我静下心来。傍晚坐在海滩边，听着涛声拍打海岸，重新思考生活的本质和未来的方向。海浪带着温热，安抚着旅途中的疲惫与思绪。",
-        platform: "小红书 / Red"
-      },
-      {
-        title: "America!, Mexico, Costa Rica, Canada",
-        image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji1.JPG",
-        images: [
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji1.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji2.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji3.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji4.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji5.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji6.HEIC",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji7.HEIC"
-        ],
-        content: "跨越北美与中美的壮丽旅程，从美国的繁华都市，到墨西哥的古老遗迹、哥斯达黎加的热带雨林，再至加拿大的澄澈湖光。在不同 culture 与自然生态的剧烈转变中，观察并感悟多元人类行为的多样魅力。",
         platform: "小红书 / Red"
       }
     ],
@@ -565,6 +607,9 @@ const SHARE_ITEMS = {
       {
         title: "Be a Free Bird, Fly Towards Your Mountain",
         image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/IMG_5363.jpg",
+        images: [
+          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/IMG_5363.jpg"
+        ],
         content: "People are always confused by the same question at different stages of life:\nWho am I, and where am I going?\n\nI used to seek answers eagerly in various life experiences, trying to categorize myself under tidy labels. Labels can feel important—they validate our self-worth. Seeing a label feels like understanding oneself: 'I want to be a great market analyst,' 'I am an ENFJ,' 'I want to...'\n\nAll self-awareness starts with expressing 'me.' However, not every expression is pure or authentic. Under the gaze of others, we tend to prioritize the most glamorous labels first. We say, 'Yes, I am a market analyst, and I also dream of traveling.' But in truth, what we really want is to become the wind, flying over to the other side of the mountain.\n\nThe truly critical things get pushed to the end, briefly ignored by us. Yet, many choose to ignore them for a lifetime, never choosing to become who they genuinely want to be.\n\nSince my undergraduate years, I was constantly agonizing at my desk: what job should I look for, and where should I go? I felt trapped in a jar, unable to break the default rules of society. I kept telling myself that after graduating from a top university, I should strive to be someone who makes good money.\n\nIs there really only one way to paint this blank canvas of life? No. After graduation, I spent 18 days living in Indonesia. I fell in love with the breeze, the ocean, the food, and the people here. I realized that as long as I am in a land I adore, I can tightly hold on to the self I want to see. Bali became a sanctuary for me to quiet down, practice, exercise, and write. The same natural connection happens elsewhere: socializing, visiting galleries, and cycling in Shanghai; enjoying art, fine food, and sunsets in Paris.\n\nI have no complaints about any of the industries I worked in. The secret is simple: if I can do it in a place I truly love, life flows much more smoothly. Put simply, treat yourself as a free bird. If you love traveling and want to live in different places, don't sweat the secondary issues. Make this your primary life quest, and let all other choices serve as tools to support it.\n\nA former love once told me: 'Once someone finds themselves, they will never forget that feeling.' Today, I finally understand the essence of it. That feeling will reside with you, waiting until you acknowledge it and hold it high. Do not ignore your most authentic feelings; do not deliberately suppress them.\n\nFreedom is like the wind, and life is short—just be yourself.",
         platform: "Xiaohongshu"
       }
@@ -617,21 +662,6 @@ const SHARE_ITEMS = {
         ],
         content: "Traveling solo through the tropical breezes of Hainan, this island sanctuary allowed me to quiet down. Sitting by the beach at dusk, listening to the waves, and reflecting on the essence of life and future directions.",
         platform: "Personal Blog"
-      },
-      {
-        title: "America!, Mexico, Costa Rica, Canada",
-        image: "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji1.JPG",
-        images: [
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji1.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji2.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji3.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji4.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji5.JPG",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji6.HEIC",
-          "https://raw.githubusercontent.com/mn5t4jbm48-sudo/my-images/main/dji7.HEIC"
-        ],
-        content: "An epic journey across North and Central America, from vibrant cities in the US, ancient ruins in Mexico, cloud forests in Costa Rica, to majestic lakes in Canada. Exploring diverse ecosystem structures and cultural behaviors.",
-        platform: "Instagram / Personal Blog"
       }
     ],
     badminton: [
@@ -826,7 +856,7 @@ export default function App() {
       {/* FIXED TOP BAR */}
       <header className="fixed top-0 left-0 w-full z-40 bg-white/95 backdrop-blur-sm border-b border-neutral-200/80 px-6 lg:px-12 py-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <span className="font-display text-lg font-bold tracking-tight text-neutral-950 uppercase">
+          <span className="font-display text-lg font-bold tracking-tight text-neutral-950 uppercase selection-none cursor-pointer" onClick={() => scrollToSection("about")}>
             {t.header.brand}
           </span>
           <span className="hidden sm:inline text-xs font-mono text-neutral-400 border-l border-neutral-200 pl-3 uppercase">
@@ -834,14 +864,32 @@ export default function App() {
           </span>
         </div>
 
-        {/* Global Localized Clock representing high strategic efficiency */}
-        <div className="hidden md:flex items-center gap-2 text-neutral-400 font-mono text-xs">
-          <Clock className="w-3.5 h-3.5" />
-          <span>{lang === "zh" ? "时区: 美国东部" : "Time zone: EST"}</span>
+        {/* Dynamic Header Nav links for fast jumping */}
+        <div className="hidden lg:flex items-center gap-6 font-mono text-[10px] tracking-wider">
+          {(Object.keys(sectionRefs) as Array<keyof typeof sectionRefs>).map((sec) => {
+            const isActive = activeSection === sec;
+            return (
+              <button
+                key={sec}
+                onClick={() => scrollToSection(sec)}
+                className={`transition-all duration-200 hover:text-neutral-950 uppercase cursor-pointer ${
+                  isActive ? "text-neutral-950 font-bold border-b border-neutral-950" : "text-neutral-400"
+                }`}
+              >
+                {t.nav[sec]}
+              </button>
+            );
+          })}
         </div>
 
         {/* Elegant Bilingual Switcher */}
         <div className="flex items-center gap-4">
+          {/* Global Localized Clock representing high strategic efficiency */}
+          <div className="hidden md:flex items-center gap-2 text-neutral-400 font-mono text-xs mr-2">
+            <Clock className="w-3.5 h-3.5" />
+            <span>{lang === "zh" ? "时区: 美国东部" : "Time zone: EST"}</span>
+          </div>
+
           <button 
             id="lang-toggler"
             onClick={() => setLang(lang === "zh" ? "en" : "zh")}
@@ -1062,140 +1110,278 @@ export default function App() {
               </p>
             </div>
 
-            {/* 3-Column Structured Layout for Education, Skills & Experience */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            {/* 2-Row Split Layout for elegant side-by-side structures */}
+            <div className="space-y-12">
               
-              {/* EDUCATION & SKILLS PANEL */}
-              <div className="lg:col-span-5 space-y-12">
+              {/* Row 1 Grid: Education & Experiences */}
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 
-                {/* Education section in clean container */}
-                <div className="border border-neutral-200 p-6 space-y-6">
-                  <div className="flex items-center gap-2 pb-3 border-b border-neutral-200">
-                    <BookOpen className="w-4 h-4 text-neutral-950" />
-                    <h3 className="font-mono text-xs font-bold tracking-widest text-neutral-950 uppercase">
-                      {t.profile.eduTitle}
-                    </h3>
-                  </div>
-
-                  {t.profile.eduList.map((edu, idx) => (
-                    <div key={idx} className="space-y-3">
-                      <div className="flex justify-between items-start flex-wrap gap-2">
-                        <h4 className="text-sm font-bold text-neutral-900 leading-snug">{edu.school}</h4>
-                        <span className="font-mono text-[10px] text-neutral-400 border border-neutral-200 px-2 py-0.5">{edu.period}</span>
-                      </div>
-                      <p className="text-xs text-neutral-600 font-medium italic">{edu.degree}</p>
-                      <p className="font-mono text-[11px] text-neutral-900 font-bold bg-neutral-100 px-2 py-1 inline-block">{edu.GPA}</p>
-                      <p className="text-neutral-500 text-xs leading-relaxed">{edu.courses}</p>
-                      {idx < t.profile.eduList.length - 1 && <div className="border-b border-dashed border-neutral-200 my-4" />}
-                    </div>
-                  ))}
-                </div>
-
-                {/* Interactive Capability Dashboard */}
-                <div className="border border-neutral-200 p-6 space-y-6">
-                  <div className="flex items-center gap-2 pb-3 border-b border-neutral-200 justify-between">
-                    <div className="flex items-center gap-2">
-                      <Layers className="w-4 h-4 text-neutral-950" />
+                {/* EDUCATION PANEL (Left, lg:col-span-5) */}
+                <div className="lg:col-span-5 space-y-12">
+                  {/* Education section in clean container */}
+                  <div className="border border-neutral-200 p-6 space-y-6 bg-white shadow-sm">
+                    <div className="flex items-center gap-2 pb-3 border-b border-neutral-200">
+                      <BookOpen className="w-4 h-4 text-neutral-950" />
                       <h3 className="font-mono text-xs font-bold tracking-widest text-neutral-950 uppercase">
-                        {t.profile.skillsTitle}
+                        {t.profile.eduTitle}
                       </h3>
                     </div>
-                    <span className="font-mono text-[9px] text-[#a3a3a3] uppercase">{lang === 'zh' ? '交互看板' : 'INTERACTIVE'}</span>
-                  </div>
 
-                  <p className="text-neutral-400 text-xs leading-relaxed">{t.profile.skillsDesc}</p>
-
-                  <div className="flex flex-col gap-3">
-                    {t.profile.skillsCategories.map((cat) => {
-                      const isSelected = selectedSkill === cat.id;
-                      return (
-                        <div 
-                          key={cat.id}
-                          className={`border p-4 transition-all duration-300 cursor-pointer ${
-                            isSelected 
-                              ? "bg-neutral-950 text-white border-neutral-950 shadow-md"
-                              : "border-neutral-200 hover:border-neutral-400 bg-white"
-                          }`}
-                          onClick={() => setSelectedSkill(cat.id)}
-                        >
-                          <div className="flex justify-between items-center mb-2">
-                            <h4 className="text-xs font-bold tracking-wider font-mono">{cat.category}</h4>
-                            <ChevronRight className={`w-3.5 h-3.5 transition-transform ${isSelected ? "rotate-90 text-white" : "text-neutral-400"}`} />
-                          </div>
-
-                          <div className="flex flex-wrap gap-1.5 mt-2">
-                            {cat.tools.map((tool, i) => (
-                              <span 
-                                key={i} 
-                                className={`text-[9px] font-mono border px-2 py-0.5 ${
-                                  isSelected 
-                                    ? "bg-neutral-800 text-neutral-200 border-neutral-700" 
-                                    : "bg-neutral-50 text-neutral-800 border-neutral-200"
-                                }`}
-                              >
-                                {tool}
-                              </span>
-                            ))}
-                          </div>
-
-                          {isSelected && (
-                            <motion.p 
-                              initial={{ opacity: 0, height: 0 }}
-                              animate={{ opacity: 1, height: "auto" }}
-                              className="text-[11px] text-neutral-300 border-t border-neutral-800 mt-3 pt-3 leading-relaxed"
-                            >
-                              <strong>{lang === 'zh' ? '实战证据:' : 'Evidence:'}</strong> {cat.evidence}
-                            </motion.p>
-                          )}
+                    {t.profile.eduList.map((edu, idx) => (
+                      <div key={idx} className="space-y-3">
+                        <div className="flex justify-between items-start flex-wrap gap-2">
+                          <h4 className="text-sm font-bold text-neutral-900 leading-snug">{edu.school}</h4>
+                          <span className="font-mono text-[10px] text-neutral-400 border border-neutral-200 px-2 py-0.5">{edu.period}</span>
                         </div>
-                      );
-                    })}
+                        <p className="text-xs text-neutral-600 font-medium italic">{edu.degree}</p>
+                        <p className="font-mono text-[11px] text-neutral-900 font-bold bg-neutral-100 px-2 py-1 inline-block">{edu.GPA}</p>
+                        <p className="text-neutral-500 text-xs leading-relaxed">{edu.courses}</p>
+                        {idx < t.profile.eduList.length - 1 && <div className="border-b border-dashed border-neutral-200 my-4" />}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* RELEVANT EXPERIENCES CHRONOLOGY (Right, lg:col-span-7) */}
+                <div className="lg:col-span-7 space-y-6">
+                  <div className="border border-neutral-200 p-6 space-y-6 bg-white shadow-sm">
+                    <div className="flex items-center gap-2 pb-3 border-b border-neutral-200">
+                      <Briefcase className="w-4 h-4 text-neutral-950" />
+                      <h3 className="font-mono text-xs font-bold tracking-widest text-neutral-950 uppercase">
+                        {t.profile.expTitle}
+                      </h3>
+                    </div>
+
+                    {/* Standard chronological listing */}
+                    <div className="space-y-8 divide-y divide-neutral-200">
+                      {t.profile.experiences.map((exp, idx) => (
+                        <div key={idx} className={`space-y-4 ${idx > 0 ? "pt-8" : ""}`}>
+                          
+                          {/* Company & Role row */}
+                          <div className="flex justify-between items-start flex-wrap gap-2">
+                            <div>
+                              <h4 className="text-neutral-950 font-bold text-base tracking-tight">{exp.company}</h4>
+                              <p className="text-xs font-mono text-neutral-500 mt-1">{exp.role}</p>
+                            </div>
+                            <span className="font-mono text-xs text-neutral-900 border border-neutral-900 bg-white px-2.5 py-1">
+                              {exp.period}
+                            </span>
+                          </div>
+
+                          {/* Bullets lists */}
+                          <ul className="space-y-3 list-none font-sans">
+                            {exp.bullets.map((bullet, bIdx) => (
+                              <li key={bIdx} className="flex items-start text-xs text-neutral-500 leading-relaxed gap-2.5">
+                                <span className="text-neutral-950 font-mono font-bold mt-0.5 select-none">[•]</span>
+                                <span className="text-neutral-600 hover:text-neutral-900 transition-colors">{bullet}</span>
+                              </li>
+                            ))}
+                          </ul>
+
+                        </div>
+                      ))}
+                    </div>
+
                   </div>
                 </div>
 
               </div>
 
-              {/* PROFESSIONAL EXPERIENCE CHRONOLOGY */}
-              <div className="lg:col-span-7 space-y-6">
-                <div className="border border-neutral-200 p-6 space-y-6 bg-white shadow-sm">
-                  <div className="flex items-center gap-2 pb-3 border-b border-neutral-200">
-                    <Briefcase className="w-4 h-4 text-neutral-950" />
-                    <h3 className="font-mono text-xs font-bold tracking-widest text-neutral-950 uppercase">
-                      {t.profile.expTitle}
-                    </h3>
-                  </div>
-
-                  {/* Standard chronological listing */}
-                  <div className="space-y-8 divide-y divide-neutral-200">
-                    {t.profile.experiences.map((exp, idx) => (
-                      <div key={idx} className={`space-y-4 ${idx > 0 ? "pt-8" : ""}`}>
-                        
-                        {/* Company & Role row */}
-                        <div className="flex justify-between items-start flex-wrap gap-2">
-                          <div>
-                            <h4 className="text-neutral-950 font-bold text-base tracking-tight">{exp.company}</h4>
-                            <p className="text-xs font-mono text-neutral-500 mt-1">{exp.role}</p>
-                          </div>
-                          <span className="font-mono text-xs text-neutral-900 border border-neutral-900 bg-white px-2.5 py-1">
-                            {exp.period}
-                          </span>
-                        </div>
-
-                        {/* Bullets lists */}
-                        <ul className="space-y-3 list-none font-sans">
-                          {exp.bullets.map((bullet, bIdx) => (
-                            <li key={bIdx} className="flex items-start text-xs text-neutral-500 leading-relaxed gap-2.5">
-                              <span className="text-neutral-950 font-mono font-bold mt-0.5 select-none">[•]</span>
-                              <span className="text-neutral-600 hover:text-neutral-900 transition-colors">{bullet}</span>
-                            </li>
-                          ))}
-                        </ul>
-
+              {/* Row 2 Grid: Capabilities & Brands Side-By-Side (Aligned to top) */}
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-12 border-t border-neutral-200">
+                
+                {/* INTERACTIVE CAPABILITY DASHBOARD (Left, lg:col-span-5) */}
+                <div className="lg:col-span-5">
+                  <div className="border border-neutral-200 p-6 space-y-6 bg-white shadow-sm">
+                    <div className="flex items-center gap-2 pb-3 border-b border-neutral-200 justify-between">
+                      <div className="flex items-center gap-2">
+                        <Layers className="w-4 h-4 text-neutral-950" />
+                        <h3 className="font-mono text-xs font-bold tracking-widest text-neutral-950 uppercase">
+                          {t.profile.skillsTitle}
+                        </h3>
                       </div>
-                    ))}
-                  </div>
+                      <span className="font-mono text-[9px] text-[#a3a3a3] uppercase">{lang === 'zh' ? '交互看板' : 'INTERACTIVE'}</span>
+                    </div>
 
+                    <p className="text-neutral-400 text-xs leading-relaxed">{t.profile.skillsDesc}</p>
+
+                    <div className="flex flex-col gap-3">
+                      {t.profile.skillsCategories.map((cat) => {
+                        const isSelected = selectedSkill === cat.id;
+                        return (
+                          <div 
+                            key={cat.id}
+                            className={`border p-4 transition-all duration-300 cursor-pointer ${
+                              isSelected 
+                                ? "bg-neutral-950 text-white border-neutral-950 shadow-md"
+                                : "border-neutral-200 hover:border-neutral-400 bg-white"
+                            }`}
+                            onClick={() => setSelectedSkill(cat.id)}
+                          >
+                            <div className="flex justify-between items-center mb-2">
+                              <h4 className="text-xs font-bold tracking-wider font-mono">{cat.category}</h4>
+                              <ChevronRight className={`w-3.5 h-3.5 transition-transform ${isSelected ? "rotate-90 text-white" : "text-neutral-400"}`} />
+                            </div>
+
+                            <div className="flex flex-wrap gap-1.5 mt-2">
+                              {cat.tools.map((tool, i) => (
+                                <span 
+                                  key={i} 
+                                  className={`text-[9px] font-mono border px-2 py-0.5 ${
+                                    isSelected 
+                                      ? "bg-neutral-800 text-neutral-200 border-neutral-700" 
+                                      : "bg-neutral-50 text-neutral-800 border-neutral-200"
+                                  }`}
+                                >
+                                  {tool}
+                                </span>
+                              ))}
+                            </div>
+
+                            {isSelected && (
+                              <motion.p 
+                                initial={{ opacity: 0, height: 0 }}
+                                animate={{ opacity: 1, height: "auto" }}
+                                className="text-[11px] text-neutral-300 border-t border-neutral-800 mt-3 pt-3 leading-relaxed"
+                              >
+                                <strong>{lang === 'zh' ? '实战证据:' : 'Evidence:'}</strong> {cat.evidence}
+                              </motion.p>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
                 </div>
+
+                {/* BRAND EXPERIENCES PANEL (Right, lg:col-span-7) */}
+                <div className="lg:col-span-7">
+                  <div className="border border-neutral-200 p-6 space-y-6 bg-white shadow-sm h-full flex flex-col justify-between">
+                    <div className="space-y-6">
+                      <div className="flex items-center gap-2 pb-3 border-b border-neutral-200 justify-between">
+                        <div className="flex items-center gap-2">
+                          <Globe className="w-4 h-4 text-neutral-950" />
+                          <h3 className="font-mono text-xs font-bold tracking-widest text-[#171717] uppercase">
+                            {lang === "zh" ? "BRANDS / 合作品牌" : "BRANDS I'VE WORKED WITH"}
+                          </h3>
+                        </div>
+                        <span className="font-mono text-[9px] text-[#a3a3a3] uppercase">{lang === 'zh' ? '品牌矩阵' : 'BRAND SPECTRUM'}</span>
+                      </div>
+
+                      <p className="text-neutral-500 text-xs leading-relaxed font-mono">
+                        {lang === 'zh' 
+                          ? '曾深度参与研究与策略工作的全球品牌矩阵' 
+                          : "Global brands I've contributed to through deep consumer research & brand strategy"}
+                      </p>
+
+                      {/* 3-Column sub-grid for brand cards */}
+                      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        {t.brands.list.map((brand, idx) => {
+                          // Custom minimal logo styles based on brand name
+                          const getLogoPlaceholder = (name: string) => {
+                            const lowerName = name.toLowerCase();
+                            if (lowerName.includes("free") || lowerName.includes("people")) {
+                              return (
+                                <span className="font-serif italic font-light tracking-[0.2em] text-neutral-800 uppercase text-xs text-center">
+                                  Free People
+                                </span>
+                              );
+                            }
+                            if (lowerName.includes("olay") || lowerName.includes("p&g")) {
+                              return (
+                                <div className="flex flex-col items-center leading-none text-center">
+                                  <span className="font-sans font-black tracking-[0.15em] text-neutral-950 text-[11px] uppercase border-b border-neutral-950 pb-0.5">OLAY</span>
+                                  <span className="text-[6.5px] font-mono tracking-wider text-neutral-400 mt-1 uppercase">P&G PROJECT</span>
+                                </div>
+                              );
+                            }
+                            if (lowerName.includes("kiehl")) {
+                              return (
+                                <div className="border border-neutral-800 px-2.5 py-0.5 font-mono text-center text-neutral-900 text-[10px] font-semibold uppercase tracking-wider bg-white">
+                                  Kiehl's
+                                </div>
+                              );
+                            }
+                            if (lowerName.includes("pfizer") || lowerName.includes("viagra")) {
+                              return (
+                                <span className="font-sans font-black italic tracking-tighter text-neutral-900 text-xs uppercase text-center">
+                                  PFIZER <span className="font-mono text-[8px] font-normal not-italic text-neutral-400">®</span>
+                                </span>
+                              );
+                            }
+                            if (lowerName.includes("dove")) {
+                              return (
+                                <span className="font-serif italic tracking-widest text-[#262626] text-xs font-medium lowercase text-center">
+                                  dove
+                                </span>
+                              );
+                            }
+                            if (lowerName.includes("colgate")) {
+                              return (
+                                <div className="border-l border-r border-neutral-950 px-2 py-0.5 font-sans font-black tracking-widest text-neutral-900 text-[10px] uppercase text-center">
+                                  COLGATE
+                                </div>
+                              );
+                            }
+                            if (lowerName.includes("abu dhabi") || lowerName.includes("tourism")) {
+                              return (
+                                <span className="font-serif tracking-[0.25em] font-light text-neutral-950 text-[9px] text-center uppercase leading-tight">
+                                  ABU DHABI
+                                </span>
+                              );
+                            }
+                            if (lowerName.includes("bimbo")) {
+                              return (
+                                <span className="font-sans font-extrabold tracking-widest text-white bg-neutral-950 px-1.5 py-0.5 text-[9px] uppercase text-center">
+                                  BIMBO
+                                </span>
+                              );
+                            }
+                            if (lowerName.includes("jelly")) {
+                              return (
+                                <span className="font-mono font-bold tracking-widest text-neutral-900 text-[9px] border border-dashed border-neutral-950 py-0.5 px-1.5 uppercase text-center">
+                                  JELLY BELLY
+                                </span>
+                              );
+                            }
+                            return (
+                              <span className="font-sans font-black text-xs tracking-wider text-neutral-800 uppercase text-center">
+                                {name}
+                              </span>
+                            );
+                          };
+
+                          return (
+                            <div 
+                              key={idx} 
+                              className="border border-neutral-200 hover:border-neutral-950 transition-all duration-300 flex flex-col bg-white overflow-hidden group select-none shadow-sm"
+                            >
+                              {/* Top half: stylized logo placeholder container, full width */}
+                              <div className="bg-neutral-50 h-[72px] flex items-center justify-center p-2.5 border-b border-neutral-200 select-none">
+                                <div className="transform group-hover:scale-105 transition-transform duration-300 flex items-center justify-center">
+                                  {getLogoPlaceholder(brand.name)}
+                                </div>
+                              </div>
+
+                              {/* Bottom half: brand name + project details */}
+                              <div className="p-3 bg-white flex flex-col justify-between flex-1 text-left">
+                                <div>
+                                  <h4 className="font-bold text-[10px] text-neutral-900 leading-tight uppercase">
+                                    {brand.name}
+                                  </h4>
+                                  <p className="text-[10px] text-neutral-400 font-mono leading-tight mt-1.5 line-clamp-2">
+                                    {brand.project}
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
               </div>
 
             </div>
@@ -1355,51 +1541,112 @@ export default function App() {
 
             {/* Grid display layout */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-              {t.portfolio.items.map((item) => (
-                <div 
-                  key={item.id}
-                  className="border border-neutral-200 bg-white group p-5 flex flex-col justify-between space-y-6 hover:shadow-lg hover:border-neutral-900 transition-all duration-300"
-                >
-                  
-                  {/* Photo screenshot container with subtle ratio overlay */}
-                  <div className="space-y-3 text-left">
-                    <div className="relative overflow-hidden border border-neutral-100 bg-neutral-50 aspect-video grayscale group-hover:grayscale-0 transition-all duration-500">
-                      <img 
-                        src={item.thumbnail} 
-                        alt={item.title}
-                        className="w-full h-full object-cover"
-                        referrerPolicy="no-referrer"
-                      />
-                      <div className="absolute top-3 left-3 bg-neutral-950 text-white font-mono text-[9px] tracking-widest uppercase px-2 py-0.5">
-                        {item.category}
+              {t.portfolio.items.map((item) => {
+                if (item.isVideo) {
+                  return (
+                    <div 
+                      key={item.id}
+                      className="border border-neutral-200 bg-white group p-5 flex flex-col justify-between space-y-6 hover:shadow-lg hover:border-neutral-900 transition-all duration-300 md:col-span-2"
+                    >
+                      <div className="space-y-4 text-left">
+                        {/* Title & category tag above video */}
+                        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-neutral-100 pb-3">
+                          <h3 className="text-neutral-950 font-bold text-base sm:text-lg tracking-tight">
+                            {item.title}
+                          </h3>
+                          <div className="inline-block bg-neutral-950 text-white font-mono text-[9px] tracking-widest uppercase px-2 py-0.5 max-w-max">
+                            {item.category}
+                          </div>
+                        </div>
+
+                        {/* Video iframe */}
+                        <div className="relative overflow-hidden border border-neutral-200 bg-neutral-50 w-full h-[400px]">
+                          <iframe
+                            src={item.videoUrl}
+                            className="w-full h-full border-0"
+                            scrolling="no"
+                            border="0"
+                            frameborder="no"
+                            framespacing="0"
+                            allowFullScreen={true}
+                            referrerPolicy="no-referrer"
+                          />
+                        </div>
+
+                        {/* Description and subtext below video */}
+                        <div className="space-y-3">
+                          <p className="text-neutral-700 text-xs sm:text-sm leading-relaxed whitespace-pre-line">
+                            {item.desc}
+                          </p>
+                          <p className="text-[10px] font-mono text-neutral-400">
+                            {item.subtext}
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Bottom action bar */}
+                      <div className="border-t border-neutral-100 pt-4 flex justify-between items-center">
+                        <span className="font-mono text-[9px] text-[#a3a3a3] uppercase">BILIBILI SPECIAL PROJECT</span>
+                        <a 
+                          href={item.link}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="font-mono text-xs font-bold text-neutral-950 tracking-wider flex items-center hover:underline focus:outline-none cursor-pointer"
+                        >
+                          <span>{item.linkText}</span>
+                          <ChevronRight className="w-4 h-4 ml-0.5" />
+                        </a>
                       </div>
                     </div>
+                  );
+                }
 
-                    <h3 className="text-neutral-950 font-bold text-sm tracking-tight pt-2 group-hover:text-neutral-900 transition-colors">
-                      {item.title}
-                    </h3>
-                    <p className="text-neutral-500 text-xs leading-relaxed line-clamp-2">
-                      {item.desc}
-                    </p>
+                return (
+                  <div 
+                    key={item.id}
+                    className="border border-neutral-200 bg-white group p-5 flex flex-col justify-between space-y-6 hover:shadow-lg hover:border-neutral-900 transition-all duration-300"
+                  >
+                    
+                    {/* Photo screenshot container with subtle ratio overlay */}
+                    <div className="space-y-3 text-left">
+                      <div className="relative overflow-hidden border border-neutral-100 bg-neutral-50 aspect-video grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <img 
+                          src={item.thumbnail} 
+                          alt={item.title}
+                          className="w-full h-full object-cover"
+                          referrerPolicy="no-referrer"
+                        />
+                        <div className="absolute top-3 left-3 bg-neutral-950 text-white font-mono text-[9px] tracking-widest uppercase px-2 py-0.5">
+                          {item.category}
+                        </div>
+                      </div>
+
+                      <h3 className="text-neutral-950 font-bold text-sm tracking-tight pt-2 group-hover:text-neutral-900 transition-colors">
+                        {item.title}
+                      </h3>
+                      <p className="text-neutral-500 text-xs leading-relaxed line-clamp-2">
+                        {item.desc}
+                      </p>
+                    </div>
+
+                    {/* Micro interaction action bar */}
+                    <div className="border-t border-neutral-100 pt-4 flex justify-between items-center">
+                      <span className="font-mono text-[9px] text-[#a3a3a3] uppercase">INTELLIGENCE REPORT</span>
+                      <button 
+                        onClick={() => {
+                          setActiveModalId(item.id);
+                          setModalSlideIdx(0);
+                        }}
+                        className="font-mono text-xs font-bold text-neutral-950 tracking-wider flex items-center hover:underline focus:outline-none cursor-pointer"
+                      >
+                        <span>{t.portfolio.view}</span>
+                        <ChevronRight className="w-4 h-4 ml-0.5" />
+                      </button>
+                    </div>
+
                   </div>
-
-                  {/* Micro interaction action bar */}
-                  <div className="border-t border-neutral-100 pt-4 flex justify-between items-center">
-                    <span className="font-mono text-[9px] text-[#a3a3a3] uppercase">INTELLIGENCE REPORT</span>
-                    <button 
-                      onClick={() => {
-                        setActiveModalId(item.id);
-                        setModalSlideIdx(0);
-                      }}
-                      className="font-mono text-xs font-bold text-neutral-950 tracking-wider flex items-center hover:underline focus:outline-none cursor-pointer"
-                    >
-                      <span>{t.portfolio.view}</span>
-                      <ChevronRight className="w-4 h-4 ml-0.5" />
-                    </button>
-                  </div>
-
-                </div>
-              ))}
+                );
+              })}
             </div>
 
           </div>
@@ -1625,7 +1872,7 @@ export default function App() {
               {/* Modal Internal Content layout */}
               {(() => {
                 const item = t.portfolio.items.find(x => x.id === activeModalId);
-                if (!item) return null;
+                if (!item || item.isVideo) return null;
                 const activeSlide = item.slides[modalSlideIdx];
                 
                 return (
@@ -1807,15 +2054,17 @@ export default function App() {
                       </span>
                     </div>
 
-                    {(activeShareCard.platform || activeShareTab === 'traveler') && (
+                    {(activeShareCard.platform || activeShareTab === 'traveler' || activeShareTab === 'writer') && (
                       <div className="flex items-center gap-1 text-neutral-500 font-mono text-[10px]">
                         <span>
-                          {activeShareTab === 'traveler' 
+                          {(activeShareTab === 'traveler' || activeShareTab === 'writer') 
                             ? (lang === 'zh' ? '拍摄设备：' : 'Equipment: ') 
                             : (lang === 'zh' ? '发表平台：' : 'Platform: ')}
                         </span>
                         <span className="font-sans font-semibold text-neutral-800">
-                          {activeShareTab === 'traveler' ? 'DJI Pocket 3' : activeShareCard.platform}
+                          {activeShareTab === 'traveler' 
+                            ? 'DJI Pocket 3' 
+                            : (activeShareTab === 'writer' ? 'DJI Pocket 3, iphone' : activeShareCard.platform)}
                         </span>
                       </div>
                     )}
@@ -1825,6 +2074,12 @@ export default function App() {
                   <h3 className="font-sans text-xs sm:text-sm font-bold text-neutral-950 leading-snug">
                     {activeShareCard.title}
                   </h3>
+
+                  {activeShareTab === "writer" && activeShareCard.content && (
+                    <div className="mt-4 pt-4 border-t border-neutral-100 text-xs sm:text-[13px] text-neutral-600 space-y-4 whitespace-pre-wrap font-sans leading-relaxed text-left">
+                      {activeShareCard.content}
+                    </div>
+                  )}
 
 
                 </div>
